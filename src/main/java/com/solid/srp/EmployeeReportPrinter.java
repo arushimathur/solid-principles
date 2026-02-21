@@ -1,3 +1,5 @@
+package com.solid.srp;
+
 public class EmployeeReportPrinter {
 
     public void printReport(Employee employee) {

@@ -1,3 +1,5 @@
+package com.solid.srp;
+
 public class Employee {
     private String name;
     private double salary;
